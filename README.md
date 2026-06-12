@@ -13,7 +13,7 @@ npm run dev
 
 ## 配置云雾
 
-复制 `.env.example` 为 `.env.local`，填入老师发送的配置：
+复制 `.env.example` 为 `.env.local`，填入配置：
 
 ```bash
 YUNWU_API_KEY=...
